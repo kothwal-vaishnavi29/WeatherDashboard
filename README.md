@@ -1,21 +1,32 @@
 
-# Weather Dashboard
+# WeatherNow - Live Weather Dashboard
 
-## Week 2 - SkillMe Internship
+## About the Project
+WeatherNow is a weather dashboard that displays real-time weather information for any city using the free Open-Meteo API.
 
-A responsive weather dashboard built using HTML, CSS and JavaScript.
+## Features
+- Search weather by city name
+- Live temperature information
+- Current weather conditions
+- Humidity and wind speed
+- 7-day weather forecast
+- Celsius and Fahrenheit temperature toggle
+- Loading messages and error handling
 
-### Features
-- Dynamic weather data rendering
-- Seven-day weather forecast
-- Celsius and Fahrenheit toggle
-- City search functionality
-- Weather condition emojis
-
-### Technologies Used
+## Technologies Used
 - HTML
 - CSS
 - JavaScript
+- Open-Meteo API
 
-### How to Run
-Open index.html in your browser.
+## API Used
+https://open-meteo.com/
+
+## How to Run
+1. Download or clone this repository.
+2. Open the project in VS Code.
+3. Run index.html using Live Server.
+4. Search for any city to view live weather.
+
+## Developer
+Vaishnavi Kothwal
